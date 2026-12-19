@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://github.com/LordAthis.png" width="140" style="border-radius: 50%;" alt="Attila Budai (LordAthis)" />
+  <img src="./assets/banner.svg" width="100%" alt="Attila Budai (@LordAthis) Banner" />
+
+  <br/><br/>
+
+  <img src="./assets/avatar.png" width="140" style="border-radius: 50%;" alt="Attila Budai (LordAthis)" />
 
   <h1>👋 Hi, I'm Attila Budai (@LordAthis)</h1>
 
@@ -50,6 +54,14 @@ With **25+ years of hands-on experience in IT** (since 2000), I bridge the gap b
 | **⛓️ Crypto & Blockchain** | Engaged since the early days from both theoretical and programming sides; mining hardware repair & ops (ASIC/FPGA), multi-chain analytics, and [CryptoCalc.eu](https://cryptocalc.eu). |
 | **🤖 AI Ops & Development** | Running and orchestrating private, multi-agent AI ecosystems on local server clusters, data/sentiment pipelines, and human-in-the-loop automation. |
 | **🎓 Education & Lecturing** | Delivering practical courses, workshops, and keynote talks on IT, cryptocurrency, AI, and futures studies — including introductory seminars for university faculty. |
+
+### 🖥️ Homelab & Hardware Showcase
+
+<div align="center">
+  <img src="./assets/homelab.jpg" width="80%" alt="LordAthis Homelab & Server Rack" />
+  <br/>
+  <sub><em>Self-hosted server infrastructure, multi-GPU compute cluster, and custom hardware builds.</em></sub>
+</div>
 
 ### 🚀 Featured Open-Source Projects
 
