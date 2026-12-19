@@ -48,21 +48,24 @@ With **25+ years of hands-on experience in IT** (since 2000), I bridge the gap b
 
 | Domain | Focus & Experience |
 | :--- | :--- |
-| **🖥️ Hardware & IT Servicing** | Computer & laptop repair, deep hardware diagnostics, custom cooling & 3D-printed parts, vintage computing preservation (e.g., magnetic core memory). |
-| **⚙️ Systems & Homelab Ops** | Debian/Ubuntu Linux servers, Docker, virtualization, legacy enterprise server racks, multi-GPU compute clusters, Windows hardening & automation. |
+| **🖥️ Hardware & IT Servicing** | Computer & laptop repair, deep hardware diagnostics, multi-hour stress testing, custom cooling & 3D-printed parts, and vintage computing preservation. |
+| **⚙️ Systems & Homelab Ops** | Debian/Ubuntu Linux servers, Docker, Kubernetes, virtualization, legacy enterprise server racks, multi-GPU compute clusters, Windows hardening & automation. |
 | **💻 Programming & Tooling** | PowerShell, Batch/Registry automation, Python, Rust, web & Android utilities, browser hardening, and open-source maintenance scripts. |
-| **⛓️ Crypto & Blockchain** | Engaged since the early days from both theoretical and programming sides; mining hardware repair & ops (ASIC/FPGA), multi-chain analytics, and [CryptoCalc.eu](https://cryptocalc.eu). |
+| **⛓️ Crypto & Blockchain** | Engaged since the early days from both theoretical and programming sides; mining hardware repair & ops (ASIC), multi-chain analytics, and [CryptoCalc.eu](https://cryptocalc.eu). |
 | **🤖 AI Ops & Development** | Running and orchestrating private, multi-agent AI ecosystems on local server clusters, data/sentiment pipelines, and human-in-the-loop automation. |
 | **🎓 Education & Lecturing** | Delivering practical courses, workshops, and keynote talks on IT, cryptocurrency, AI, and futures studies — including introductory seminars for university faculty. |
 
 ### 🖥️ Homelab & Hardware Showcase
 
 <div align="center">
-  <img src="https://github.com/LordAthis/LordAthis/blob/main/assets/homelab.jpeg" width="80%" alt="LordAthis Homelab & Server Rack" />
+  <img src="./assets/homelab.jpg" width="80%" alt="LordAthis Homelab & Server Rack" />
   <br/>
   <sub><em>Self-hosted server infrastructure, multi-GPU compute cluster, and custom hardware builds.</em></sub>
 </div>
 
+<p align="center">
+  📘 <strong>Read the full project overview:</strong> <a href="./Projekts/AI-HomeLab.md">AI &amp; Multi-Purpose Homelab Cluster (Projekts/AI-HomeLab.md)</a>
+</p>
 
 ### 🚀 Featured Open-Source Projects
 
@@ -83,9 +86,23 @@ With **25+ years of hands-on experience in IT** (since 2000), I bridge the gap b
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Brave-FB542B?style=flat-square&logo=brave&logoColor=white" alt="Brave" />
 </p>
+
+### 📝 Technical Articles & Hardware Testing Showcase
+
+I regularly publish hands-on technical articles, architectural deep-dives, and hardware stress-test reports *(a full index is planned for the future)*. Highlights:
+
+* 🤖 **[AI & Multi-Purpose Homelab Cluster Summary](./Projekts/AI-HomeLab.md)** — Detailed overview and article series covering my local multi-GPU & SPARC/x86_64 server cluster.
+* 🧪 **[Hardware Maintenance & Stress-Testing Sample (HU)](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — *The Great Corsair DDR3 Project*: diagnosing a faulty 24GB Triple Channel kit and proving cross-revision stability through 17–29 hour MemTest86+ stress tests on a Lenovo ThinkStation S20.
+
+### 🕹️ Retro Computing & Collector's Passion
+
+Beyond cutting-edge AI and server clusters, I am a passionate **retro hardware enthusiast and collector**, preserving historic computing artifacts and exploring how early engineering solved fundamental problems.
+
+* 🧲 **[RETRÓnia – RETRÓ Mánia: A Historic Magnetic Core Memory Module (HU)](https://logout.hu/bejegyzes/retronia_retro_mania_uton_van_hozzam_egy_csodas_to.html)** — Acquiring and studying a vintage 1950s–1970s ferrite magnetic core memory plane (~1024-bit / 128 bytes), with plans to build custom interfacing electronics to bring it back to life for testing.
 
 ### 📊 GitHub Activity
 
@@ -108,8 +125,8 @@ With **25+ years of hands-on experience in IT** (since 2000), I bridge the gap b
 
 | Terület | Fókusz és tapasztalat |
 | :--- | :--- |
-| **🖥️ Hardver és szervizelés** | Számítógép- és laptopszerviz, mélyreható hardverdiagnosztika, egyedi hűtési megoldások és 3D-nyomtatott alkatrészek, retro számítástechnika (pl. mágneses magmemória-modulok kutatása). |
-| **⚙️ Rendszer- és homelab-üzemeltetés** | Debian/Ubuntu Linux szerverek, Docker, virtualizáció, többprocesszoros szerverrack- és multi-GPU klaszter-üzemeltetés, Windows-rendszerek optimalizálása és karbantartása. |
+| **🖥️ Hardver és szervizelés** | Számítógép- és laptopszerviz, mélyreható hardverdiagnosztika, többórás stressz-tesztelés, egyedi hűtési megoldások és 3D-nyomtatott alkatrészek, retro számítástechnika. |
+| **⚙️ Rendszer- és homelab-üzemeltetés** | Debian/Ubuntu Linux szerverek, Docker, Kubernetes, virtualizáció, többprocesszoros szerverrack- és multi-GPU klaszter-üzemeltetés, Windows-rendszerek optimalizálása és karbantartása. |
 | **💻 Programozás és szkriptelés** | PowerShell, Batch/Registry automatizálás, Python, Rust, webes és Android-eszközök, böngésző-megerősítés (hardening) és nyílt forráskódú karbantartó modulok. |
 | **⛓️ Kriptó és blokklánc** | A kezdetektől foglalkozom a területtel elméleti és programozási oldalról egyaránt; bányászhardverek üzemeltetése és javítása (ASIC), több láncot kezelő monitorozó rendszerek és a [CryptoCalc.eu](https://cryptocalc.eu). |
 | **🤖 AI üzemeltetés és fejlesztés** | Saját szerverkörnyezetben futó, moduláris, többágenses (multi-agent) AI-rendszerek tervezése, adatelemzési folyamatok és emberi jóváhagyással (Human-in-the-Loop) vezérelt automatizálás. |
@@ -123,6 +140,19 @@ With **25+ years of hands-on experience in IT** (since 2000), I bridge the gap b
 * **[User_Reset_Win](https://github.com/LordAthis/User_Reset_Win)** — Windows felhasználói profil- és rendszerkarbantartó eszköztár.
 * **[BrowserLockdown](https://github.com/LordAthis/BrowserLockdown) / [CleanBrave_WinReg](https://github.com/LordAthis/CleanBrave_WinReg) / [CleanBrave_Debian](https://github.com/LordAthis/CleanBrave_Debian)** — Megerősített és megtisztított Brave böngésző-konfigurációk Windowsra és Debian Linuxra.
 * **[f404p](https://github.com/LordAthis/f404p)** — Egyszerűen telepíthető, humoros 404-es hibaoldalak.
+
+### 📝 Szakmai cikkek, Homelab és Tesztelési minták
+
+Rendszeresen írok szakmai bejegyzéseket, architektúra-terveket és hardvertesztelési esettanulmányokat *(a teljes cikktár később külön gyűjteménybe kerül)*. Kiemelt anyagok:
+
+* 🤖 **[AI & Többcélú Homelab Cluster összefoglaló](./Projekts/AI-HomeLab.md)** — Részletes projektismertető és cikksorozat a saját multi-GPU és SPARC/x86_64 szerverklaszter építéséről.
+* 🧪 **[Karbantartási és tesztelési minta: A nagy Corsair DDR3 projekt](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — Hogyan lett egy hibás 24 GB-os Triple Channel kitből tökéletesen bevizsgált konfiguráció: 17–29 órás MemTest86+ stressz-tesztek és eltérő revíziójú modulok stabilitásának bizonyítása egy Lenovo ThinkStation S20 munkaállomáson.
+
+### 🕹️ RETRO rajongás és gyűjtői szenvedély
+
+A modern AI-rendszerek és szerverklaszterek mellett elkötelezett **retró hardverrajongó és gyűjtő** vagyok. Szenvedélyem a számítástechnika történeti darabjainak megőrzése, vizsgálata és lehetőség szerinti életre keltése.
+
+* 🧲 **[RETRÓnia – RETRÓ Mánia: Úton van hozzám egy csodás történelmi darab!](https://logout.hu/bejegyzes/retronia_retro_mania_uton_van_hozzam_egy_csodas_to.html)** — Egy történelmi, 1950–1970-es évekbeli ferritmagos memória (magnetic core memory, ~1024 bit / 128 bájt) bemutatása, amelyhez saját kiegészítő vezérlőelektronika építése is tervben van.
 
 ### 📫 Kapcsolat és elérhetőségek
 
