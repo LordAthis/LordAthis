@@ -3,7 +3,7 @@
 
   <br/><br/>
 
-  <img src="./assets/avatar.png" width="140" style="border-radius: 50%;" alt="Attila Budai (LordAthis)" />
+  <img src="./assets/avatar.png" width="240" style="border-radius: 50%;" alt="Attila Budai (LordAthis)" />
 
   <h1>👋 Hi, I'm Attila Budai (@LordAthis)</h1>
 
