@@ -58,7 +58,7 @@ With **25+ years of hands-on experience in IT** (since 2000), I bridge the gap b
 ### 🖥️ Homelab & Hardware Showcase
 
 <div align="center">
-  <img src="https://github.com/LordAthis/LordAthis/blob/assets/homelab.png" width="80%" alt="LordAthis Homelab & Server Rack" />
+  <img src="https://github.com/LordAthis/LordAthis/blob/main/assets/homelab.jpeg" width="80%" alt="LordAthis Homelab & Server Rack" />
   <br/>
   <sub><em>Self-hosted server infrastructure, multi-GPU compute cluster, and custom hardware builds.</em></sub>
 </div>
