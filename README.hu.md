@@ -178,6 +178,8 @@ Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív bl
 * 🤖 **[AI & Többcélú Homelab Cluster összefoglaló](./Projekts/AI-HomeLab.md)** — Részletes projektismertető és Logout.hu cikksorozat a saját multi-GPU és SPARC/x86_64 szerverklaszter építéséről.
 * 🧪 **[Karbantartási és tesztelési minta: A nagy Corsair DDR3 projekt](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — 17–29 órás MemTest86+ stressz-tesztek egy Lenovo ThinkStation S20 munkaállomáson.
 * 📝 **[Blog-ajánló, előadások és tervezett koncepciók](./Projekts/Blog-Showcase.md)** — Válogatás a [lordathis.blogspot.com](https://lordathis.blogspot.com/) írásaiból, pl. *Ingyenes QR kód generátor 2* és régi előadások (*I. Technika hatása az életünkre*, 2016).
+* 🎓 **[Előadások és Oktatások](./Lectures-and-Education/README.md)** — Interaktív oktatási anyagok és előadások, elsőként az **[ITIL egyedi interaktív gyorstalpalóval (2026)](https://lordathis.github.io/web-hub/itil/index.html)**.
+* 🌌 **[Érdeklődési körök és Tudásbázis](./Interests-and-Research/README.md)** — Összegyűjtött anyagok: Fizika, Matematika, Jövőkutatás, RETRÓ gépek és Blokklánc technológia.
 
 ### 🕹️ RETRO rajongás és gyűjtői szenvedély
 
