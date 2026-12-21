@@ -178,6 +178,8 @@ Click any card to explore the repository or open the interactive drawer for arch
 * 🤖 **[AI & Multi-Purpose Homelab Cluster](./Projekts/AI-HomeLab.md)** — Full summary and Logout.hu article series on my self-hosted x86_64 + multi-GPU + SPARC server cluster.
 * 🧪 **[Hardware Maintenance & Stress-Testing Sample (HU)](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — *The Great Corsair DDR3 Project*: 17–29 hour MemTest86+ Triple Channel stress tests on a Lenovo ThinkStation S20.
 * 📝 **[Blog, Lectures & Planned Concepts Showcase](./Projekts/Blog-Showcase.md)** — Curated highlights from [lordathis.blogspot.com](https://lordathis.blogspot.com/), including tools (e.g., *Free QR Code Generator*) and past lectures (e.g., *Impact of Technology on Our Lives*, 2016).
+* 🎓 **[Lectures & Education](./Lectures-and-Education/README.md)** — Interactive courses and presentations, starting with the **[ITIL Interactive Crash Course (2026)](https://lordathis.github.io/web-hub/itil/index.html)**.
+* 🌌 **[Interests & Knowledge Base](./Interests-and-Research/README.md)** — Curated materials on Physics, Mathematics, Futures Studies, Retro Computing, and Blockchain Technology.
 
 ### 🕹️ Retro Computing & Collector's Passion
 
