@@ -55,7 +55,7 @@
 
 ---
 
-### 🗂️ Interaktív projektkártyák (`Projekts/`)
+### 🗂️ Projektkártyák (`Projekts/`)
 
 Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív blokkokat a részletes projekt-összefoglalókért:
 
