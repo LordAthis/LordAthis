@@ -55,7 +55,7 @@ With **25+ years of hands-on experience in IT** (since 2000), I bridge the gap b
 
 ---
 
-### 🗂️ Interactive Project Cards (`Projekts/`)
+### 🗂️ Project Cards (`Projekts/`)
 
 Click any card to explore the repository or open the interactive drawer for architectural details:
 
