@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Attila Budai (@LordAthis) Banner" />
+  <img src="./assets/banner.svg" width="100%" alt="Attila Budai (@LordAthis) Banner" />
 
   <br/><br/>
 
@@ -12,7 +12,7 @@
   </p>
 
   <p>
-    <a href="#-english">🇬🇧 English</a> &nbsp;|&nbsp; <a href="#-magyar">🇭🇺 Magyar</a>
+    <strong>🇬🇧 English</strong> &nbsp;|&nbsp; <a href="./README.hu.md">🇭🇺 Magyar</a>
   </p>
 
   <p>
@@ -35,8 +35,6 @@
 </div>
 
 ---
-
-## 🇬🇧 English
 
 > **IT enthusiast.**  
 > **Servicing, maintenance, programming, operations, crypto and blockchain technician, AI operations and development.**  
@@ -131,9 +129,11 @@ Click any card to explore the repository or open the interactive drawer for arch
   </ul>
 </details>
 
+---
+
 ### 🖥️ Homelab, Technical Articles & Blog Showcase
 
----<div align="center">
+<div align="center">
   <img src="https://github.com/LordAthis/LordAthis/blob/main/assets/homelab.jpeg" width="30%" alt="LordAthis Homelab & Server Rack" />
   <br/>
   <sub><em>Self-hosted server infrastructure, multi-GPU compute cluster, and custom hardware builds.</em></sub>
@@ -168,102 +168,10 @@ Click any card to explore the repository or open the interactive drawer for arch
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LordAthis&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
----
-
-## 🇭🇺 Magyar
-
-> **IT rajongó.**  
-> **Szervizelés, Karbantartás, Programozás, Üzemeltetés, Kriptó-, és Blokklánc technikus, AI üzemeltetés-, és fejlesztés.**  
-> **Oktatás-előadás: IT, Kriptó, AI, és Jövő-Kutatás**
-
-**2000 óta** foglalkozom informatikával, hardver- és rendszerszintű problémamegoldással. Munkámban és nyilvános projektjeimben a fizikai hardverismeretet ötvözöm a modern szoftverarchitektúrákkal, a saját üzemeltetésű (self-hosted), nyílt forráskódú megoldásokkal és a biztonságtudatos szemlélettel.
-
-### 🛠️ Fő szakterületeim
-
-| Terület | Fókusz és tapasztalat |
-| :--- | :--- |
-| **🖥️ Hardver és szervizelés** | Számítógép- és laptopszerviz, mélyreható hardverdiagnosztika, többórás stressz-tesztelés, egyedi hűtési megoldások, retro számítástechnika. |
-| **⚙️ Rendszer- és homelab-üzemeltetés** | Debian/Ubuntu Linux szerverek, Docker, Kubernetes, virtualizáció, szerverrack-üzemeltetés, Windows-rendszerek automatizált telepítése és karbantartása. |
-| **💻 Programozás és szkriptelés** | PowerShell, Batch/Registry automatizálás, Python, Rust, böngésző-kiegészítők és nyílt forráskódú karbantartó modulok. |
-| **⛓️ Kriptó és blokklánc** | A kezdetektől foglalkozom a területtel elméleti és programozási oldalról egyaránt; nyilvános projektek, mint a [CryptoCalc.eu](https://cryptocalc.eu). |
-| **🤖 AI üzemeltetés és fejlesztés** | Saját szerverkörnyezetben futó AI-klaszterek építése, automatizálási munkafolyamatok és gyakorlati AI-eszközök. |
-| **🎓 Oktatás, előadás, jövőkutatás** | Szakmai tanfolyamok, tájékoztató előadások IT, kriptovaluták, mesterséges intelligencia és jövőkutatás témakörökben — egyetemi oktatók számára tartott előadásokat is beleértve. |
-
----
-
-### 🗂️ Interaktív projektkártyák (`Projekts/`)
-
-Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív blokkokat a részletes projekt-összefoglalókért:
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LordAthis/Network-Tools">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=Network-Tools&theme=tokyonight&hide_border=true" width="100%" alt="Network-Tools" />
-      </a>
-      <details>
-        <summary>🌐 <strong>Network-Tools</strong> — Önálló hálózati diagnosztikai csomag</summary>
-        <p>PowerShell-alapú hálózatfelderítő, diagnosztikai és hibakereső eszköztár.</p>
-        <p>👉 <a href="./Projekts/Network-Tools.md">Projekt részletei</a></p>
-      </details>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LordAthis/BrowserLockdown">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=BrowserLockdown&theme=tokyonight&hide_border=true" width="100%" alt="BrowserLockdown" />
-      </a>
-      <details>
-        <summary>🔒 <strong>BrowserLockdown</strong> — Összevont böngésző-biztonsági projekt</summary>
-        <p>Ebbe a központi projektbe kerülnek összevonásra a böngésző-megerősítő és Brave-tisztító megoldásaim (Windows Registry és Debian Linux).</p>
-        <p>👉 <a href="./Projekts/BrowserLockdown.md">Projekt részletei</a></p>
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LordAthis/HardwareConflict-Resolver">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=HardwareConflict-Resolver&theme=tokyonight&hide_border=true" width="100%" alt="HardwareConflict-Resolver" />
-      </a>
-      <details>
-        <summary>🔧 <strong>HardwareConflict-Resolver</strong> — Önálló hardverkonfliktus-feloldó</summary>
-        <p>Bár az RTS része is lehetne, önállóan is kiemelt jelentőségű projekt a hardver- és illesztőprogram-ütközések feltárására és megoldására.</p>
-        <p>👉 <a href="./Projekts/HardwareConflict-Resolver.md">Projekt részletei</a></p>
-      </details>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LordAthis/A_T_I">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=A_T_I&theme=tokyonight&hide_border=true" width="100%" alt="RTS / A_T_I" />
-      </a>
-      <details>
-        <summary>⚙️ <strong>RTS Ökoszisztéma</strong> — Több repóból álló szerviz- és automatizálási rendszer</summary>
-        <p>Több különálló repót összefogó karbantartási, tesztelési és telepítés-automatizálási projekt.</p>
-        <p>👉 <a href="./Projekts/RTS.md">Projekt részletei</a></p>
-      </details>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary>🧩 <strong>Kisebb kiegészítők, böngésző-bővítmények és telepítési segédletek</strong> <em>(Kattints a lenyitáshoz)</em></summary>
-  <br/>
-  <ul>
-    <li><strong>Kisebb kiegészítők és bővítmények:</strong> <code>MotwCleaner</code>, <code>CoffeTime</code>, <code>AI_Helper_Brave_Ext</code>, <code>f404p</code> stb. → <a href="./Projekts/Utilities-and-Extensions.md">Teljes áttekintés</a></li>
-    <li><strong>Szerver- és gép-telepítési segédletek:</strong> Automatizálási szkriptek új szerverek és új gépek telepítéséhez, karbantartási munkákhoz és hibakereséshez (pl. <code>User_Reset_Win</code>).</li>
-  </ul>
-</details>
-
----
-
-### 📝 Szakmai cikkek, Homelab, Blog és RETRO
-
-* 🤖 **[AI & Többcélú Homelab Cluster összefoglaló](./Projekts/AI-HomeLab.md)** — Részletes projektismertető és Logout.hu cikksorozat a saját multi-GPU és SPARC/x86_64 szerverklaszter építéséről.
-* 🧪 **[Karbantartási és tesztelési minta: A nagy Corsair DDR3 projekt](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — 17–29 órás MemTest86+ stressz-tesztek egy Lenovo ThinkStation S20 munkaállomáson.
-* 📖 **[Blog-ajánló és tervezett koncepciók](./Projekts/Blog-Showcase.md)** — Válogatás a [lordathis.blogspot.com](https://lordathis.blogspot.com/) írásaiból, beleértve a megtervezett, cikkel dokumentált ötleteket is.
-* 🧲 **[RETRÓnia – RETRÓ Mánia: Úton van hozzám egy csodás történelmi darab!](https://logout.hu/bejegyzes/retronia_retro_mania_uton_van_hozzam_egy_csodas_to.html)** — Ferritmagos memória (~1024 bit / 128 bájt) és retro hardvergyűjtés. *(Bővebben: [Retro-Hardware-and-CoreMemory.md](./Projekts/Retro-Hardware-and-CoreMemory.md))*
-
-### 📫 Kapcsolat és elérhetőségek
+### 📫 Contact & Links
 
 * 💼 **LinkedIn:** [linkedin.com/in/lordathis](https://www.linkedin.com/in/lordathis/)
 * 📝 **Blog:** [lordathis.blogspot.com](https://lordathis.blogspot.com/)
-* 🧮 **Kriptó projekt:** [cryptocalc.eu](https://cryptocalc.eu)
+* 🧮 **Crypto Project:** [cryptocalc.eu](https://cryptocalc.eu)
 * 🎥 **YouTube:** [youtube.com/@LordAthis](https://www.youtube.com/@LordAthis)
 * 🌐 **About.me:** [about.me/lordathis](https://about.me/lordathis)
