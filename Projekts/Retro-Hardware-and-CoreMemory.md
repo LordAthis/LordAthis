@@ -1,7 +1,7 @@
 # 🕹️ Retro Computing & Hardware Testing (`@LordAthis`)
 
 <p>
-  <a href="#-english-overview">🇬🇧 English</a> &nbsp;|&nbsp; <a href="#-magyar-%C3%B6sszefoglal%C3%B3">🇭🇺 Magyar</a> &nbsp;|&nbsp; <a href="../README.md">⬅️ Back to Profile</a>
+  <a href="#-english-overview">🇬🇧 English</a> &nbsp;|&nbsp; <a href="#-magyar-%C3%B6sszefoglal%C3%B3">🇭🇺 Magyar</a> &nbsp;|&nbsp; <a href="../README.md">🇬🇧 Profile</a> &nbsp;|&nbsp; <a href="../README.hu.md">🇭🇺 Profil</a>
 </p>
 
 ---

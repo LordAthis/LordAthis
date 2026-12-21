@@ -4,7 +4,7 @@
   <a href="https://github.com/LordAthis/BrowserLockdown">
     <img src="https://img.shields.io/badge/GitHub-BrowserLockdown-181717?style=for-the-badge&logo=github" alt="BrowserLockdown Repo" />
   </a>
-  &nbsp;|&nbsp; <a href="../README.md">⬅️ Back to Profile</a>
+  &nbsp;|&nbsp; <a href="../README.md">🇬🇧 Profile</a> &nbsp;|&nbsp; <a href="../README.hu.md">🇭🇺 Profil</a>
 </p>
 
 ---
