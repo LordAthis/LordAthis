@@ -3,7 +3,7 @@
 
   <br/><br/>
 
-  <img src="./assets/avatar.png" width="140" style="border-radius: 50%;" alt="Attila Budai (LordAthis)" />
+  <img src="./assets/avatar.png" width="540" style="border-radius: 50%;" alt="Attila Budai (LordAthis)" />
 
   <h1>👋 Hi, I'm Attila Budai (@LordAthis)</h1>
 
@@ -131,12 +131,8 @@ Click any card to explore the repository or open the interactive drawer for arch
   </ul>
 </details>
 
----
-
-### 🖥️ Homelab, Technical Articles & Blog Showcase
-
-<div align="center">
-  <img src="./assets/homelab.jpg" width="80%" alt="LordAthis Homelab & Server Rack" />
+---<div align="center">
+  <img src="https://github.com/LordAthis/LordAthis/blob/main/assets/homelab.jpeg" width="30%" alt="LordAthis Homelab & Server Rack" />
   <br/>
   <sub><em>Self-hosted server infrastructure, multi-GPU compute cluster, and custom hardware builds.</em></sub>
 </div>
