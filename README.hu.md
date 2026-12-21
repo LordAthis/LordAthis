@@ -28,6 +28,9 @@
     <a href="https://www.youtube.com/@LordAthis">
       <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
     </a>
+    <a href="https://x.com/LordAthis">
+      <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+    </a>
     <a href="https://about.me/lordathis">
       <img src="https://img.shields.io/badge/About.me-00A98F?style=for-the-badge&logo=about.me&logoColor=white" alt="About.me" />
     </a>
@@ -55,7 +58,7 @@
 
 ---
 
-### 🗂️ Projektkártyák (`Projekts/`)
+### 🗂️ Interaktív projektkártyák (`Projekts/`)
 
 Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív blokkokat a részletes projekt-összefoglalókért:
 
@@ -165,7 +168,7 @@ Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív bl
 
 ---
 
-### 🖥️ Homelab, szakmai cikkek és Blog-ajánló
+### 🖥️ Homelab, oktatás, szakmai cikkek és tudásbázis
 
 <div align="center">
   <img src="https://github.com/LordAthis/LordAthis/blob/main/assets/homelab.jpeg" width="30%" alt="LordAthis Homelab és szerverrack" />
@@ -175,11 +178,11 @@ Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív bl
 
 <br/>
 
-* 🤖 **[AI & Többcélú Homelab Cluster összefoglaló](./Projekts/AI-HomeLab.md)** — Részletes projektismertető és Logout.hu cikksorozat a saját multi-GPU és SPARC/x86_64 szerverklaszter építéséről.
-* 🧪 **[Karbantartási és tesztelési minta: A nagy Corsair DDR3 projekt](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — 17–29 órás MemTest86+ stressz-tesztek egy Lenovo ThinkStation S20 munkaállomáson.
-* 📝 **[Blog-ajánló, előadások és tervezett koncepciók](./Projekts/Blog-Showcase.md)** — Válogatás a [lordathis.blogspot.com](https://lordathis.blogspot.com/) írásaiból, pl. *Ingyenes QR kód generátor 2* és régi előadások (*I. Technika hatása az életünkre*, 2016).
 * 🎓 **[Előadások és Oktatások](./Lectures-and-Education/README.md)** — Interaktív oktatási anyagok és előadások, elsőként az **[ITIL egyedi interaktív gyorstalpalóval (2026)](https://lordathis.github.io/web-hub/itil/index.html)**.
-* 🌌 **[Érdeklődési körök és Tudásbázis](./Interests-and-Research/README.md)** — Összegyűjtött anyagok: Fizika, Matematika, Jövőkutatás, RETRÓ gépek és Blokklánc technológia.
+* 🌌 **[Érdeklődési körök és Tudásbázis](./Interests-and-Research/README.md)** — Összegyűjtött anyagok: Fizika, Matematika, Jövőkutatás, RETRÓ gépek, Blokklánc technológia és kikapcsolódás.
+* 🤖 **[AI & Többcélú Homelab Cluster összefoglaló](./Projekts/AI-HomeLab.md)** — Részletes projektismertető és Logout.hu cikksorozat a saját multi-GPU és SPARC/x86_64 szerverklaszter építéséről.
+* 🧪 **[Karbantartási és tesztelési minta: A nagy Corsair DDR3 projekt](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — 17–29 órás MemTest86+ stressz-tesztek egy Lenovo ThinkStation S20 munkaállomáson *(sokéves, pozitív HardverAprós közösségi visszajelzésekkel alátámasztva)*.
+* 📝 **[Blog-ajánló, előadások és videók](./Projekts/Blog-Showcase.md)** — Válogatás a [lordathis.blogspot.com](https://lordathis.blogspot.com/), a Logout.hu és a YouTube csatornám tartalmaiból.
 
 ### 🕹️ RETRO rajongás és gyűjtői szenvedély
 
@@ -210,4 +213,5 @@ Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív bl
 * 📝 **Blog:** [lordathis.blogspot.com](https://lordathis.blogspot.com/)
 * 🧮 **Kriptó projekt:** [cryptocalc.eu](https://cryptocalc.eu)
 * 🎥 **YouTube:** [youtube.com/@LordAthis](https://www.youtube.com/@LordAthis)
+* 𝕏 **X / Twitter:** [x.com/LordAthis](https://x.com/LordAthis)
 * 🌐 **About.me:** [about.me/lordathis](https://about.me/lordathis)
