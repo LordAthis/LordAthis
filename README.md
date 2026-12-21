@@ -62,12 +62,34 @@ Click any card to explore the repository or open the interactive drawer for arch
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/LordAthis/RTS">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=RTS&theme=tokyonight&hide_border=true" width="100%" alt="RTS" />
+      </a>
+      <details>
+        <summary>⚙️ <strong>RTS Ecosystem</strong> — Multi-Repo Servicing &amp; Automation</summary>
+        <p>Modular servicing, diagnostics, and deployment ecosystem uniting 18+ public repos, with an upcoming commercial/closed-source unified GUI hub (<code>.exe</code>).</p>
+        <p>👉 <a href="./Projekts/RTS.md">Read Project Details</a></p>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LordAthis/IWS">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=IWS&theme=tokyonight&hide_border=true" width="100%" alt="IWS" />
+      </a>
+      <details>
+        <summary>🛡️ <strong>IWS</strong> — Increase Windows Security</summary>
+        <p>Standalone Windows security hardening toolkit with a GUI installer, also serving as a core security module within RTS.</p>
+        <p>👉 <a href="./Projekts/IWS.md">Read Project Details</a></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/LordAthis/Network-Tools">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=Network-Tools&theme=tokyonight&hide_border=true" width="100%" alt="Network-Tools" />
       </a>
       <details>
         <summary>🌐 <strong>Network-Tools</strong> — Dedicated Network Diagnostics Suite</summary>
-        <p>Standalone PowerShell-based network discovery, diagnostics, and troubleshooting toolkit.</p>
+        <p>Standalone PowerShell/Linux/macOS network discovery &amp; diagnostics toolkit, plus an Android app (currently on <code>feature/android-app</code>, soon merging to <code>main</code>).</p>
         <p>👉 <a href="./Projekts/Network-Tools.md">Read Project Details</a></p>
       </details>
     </td>
@@ -76,8 +98,8 @@ Click any card to explore the repository or open the interactive drawer for arch
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=BrowserLockdown&theme=tokyonight&hide_border=true" width="100%" alt="BrowserLockdown" />
       </a>
       <details>
-        <summary>🔒 <strong>BrowserLockdown</strong> — Unified Browser Security & Debloat</summary>
-        <p>The upcoming unified home merging all browser hardening and Brave debloat projects (Windows Registry & Debian Linux policies).</p>
+        <summary>🔒 <strong>BrowserLockdown</strong> — Unified Browser Security &amp; Debloat</summary>
+        <p>The upcoming unified home merging all browser hardening and Brave debloat projects (Windows Registry &amp; Debian Linux policies).</p>
         <p>👉 <a href="./Projekts/BrowserLockdown.md">Read Project Details</a></p>
       </details>
     </td>
@@ -88,28 +110,40 @@ Click any card to explore the repository or open the interactive drawer for arch
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=HardwareConflict-Resolver&theme=tokyonight&hide_border=true" width="100%" alt="HardwareConflict-Resolver" />
       </a>
       <details>
-        <summary>🔧 <strong>HardwareConflict-Resolver</strong> — Standalone Hardware Resolution</summary>
-        <p>Major standalone initiative (interoperable with RTS) focused on detecting and resolving complex hardware and driver conflicts.</p>
+        <summary>🔧 <strong>HardwareConflict-Resolver (HCR)</strong> — Standalone Hardware Resolution</summary>
+        <p>Major standalone initiative (interoperable with RTS) focused on detecting and resolving complex hardware, driver, and service conflicts.</p>
         <p>👉 <a href="./Projekts/HardwareConflict-Resolver.md">Read Project Details</a></p>
       </details>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/LordAthis/A_T_I">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=A_T_I&theme=tokyonight&hide_border=true" width="100%" alt="RTS / A_T_I" />
+      <a href="https://github.com/LordAthis/DeepSysTools">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=DeepSysTools&theme=tokyonight&hide_border=true" width="100%" alt="DeepSysTools" />
       </a>
       <details>
-        <summary>⚙️ <strong>RTS Ecosystem</strong> — Multi-Repo Servicing & Automation</summary>
-        <p>A multi-repository servicing, testing, and deployment automation ecosystem spanning several specialized repos.</p>
-        <p>👉 <a href="./Projekts/RTS.md">Read Project Details</a></p>
+        <summary>🛠️ <strong>DeepSysTools (DST)</strong> — Deep Windows Settings &amp; Diagnostics</summary>
+        <p>Simplifies access to deeply hidden and legacy Windows system settings, diagnostics, and repair tools (part of RTS).</p>
+        <p>👉 <a href="./Projekts/RTS.md">Read in RTS Overview</a></p>
       </details>
     </td>
   </tr>
 </table>
 
 <details>
-  <summary>🧩 <strong>Smaller Utilities, Extensions & Deployment Helpers</strong> <em>(Click to expand)</em></summary>
+  <summary>🧩 <strong>Smaller Utilities, Extensions &amp; Maintenance Helpers</strong> <em>(Click to expand)</em></summary>
   <br/>
   <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/LordAthis/User_Reset_Win">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=User_Reset_Win&theme=tokyonight&hide_border=true" width="100%" alt="User_Reset_Win" />
+        </a>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/LordAthis/DiagMailer">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=DiagMailer&theme=tokyonight&hide_border=true" width="100%" alt="DiagMailer" />
+        </a>
+      </td>
+    </tr>
     <tr>
       <td width="50%" valign="top">
         <a href="https://github.com/LordAthis/MotwCleaner">
@@ -117,15 +151,15 @@ Click any card to explore the repository or open the interactive drawer for arch
         </a>
       </td>
       <td width="50%" valign="top">
-        <a href="https://github.com/LordAthis/User_Reset_Win">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=User_Reset_Win&theme=tokyonight&hide_border=true" width="100%" alt="User_Reset_Win" />
+        <a href="https://github.com/LordAthis/torlink_GUI_-Hu">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=torlink_GUI_-Hu&theme=tokyonight&hide_border=true" width="100%" alt="torlink_GUI_-Hu" />
         </a>
       </td>
     </tr>
   </table>
   <ul>
-    <li><strong>Utilities &amp; Browser Extensions:</strong> <code>MotwCleaner</code>, <code>CoffeTime</code>, <code>AI_Helper_Brave_Ext</code>, <code>f404p</code>, and more → <a href="./Projekts/Utilities-and-Extensions.md">Full Overview</a></li>
-    <li><strong>Server &amp; Workstation Helpers:</strong> Automation scripts for fresh server installs, new PC deployments, routine maintenance, and troubleshooting.</li>
+    <li><strong>Utilities &amp; Browser Extensions:</strong> <code>MotwCleaner</code> (Hu/En/De/Fr), <code>DiagMailer</code>, <code>win11_stop.bat</code>, <code>torlink_GUI_-Hu</code>, <code>CoffeTime</code>, <code>AI_Helper_Brave_Ext</code>, <code>all_bookmark_to_one</code> <em>(planned)</em>, <code>f404p</code> → <a href="./Projekts/Utilities-and-Extensions.md">Full Overview</a></li>
+    <li><strong>Maintenance &amp; Deployment Helpers:</strong> <code>User_Reset_Win</code>, <code>SetUpER</code>, and automation scripts for fresh server installs, new PC setups, routine maintenance, and troubleshooting.</li>
   </ul>
 </details>
 
@@ -143,7 +177,7 @@ Click any card to explore the repository or open the interactive drawer for arch
 
 * 🤖 **[AI & Multi-Purpose Homelab Cluster](./Projekts/AI-HomeLab.md)** — Full summary and Logout.hu article series on my self-hosted x86_64 + multi-GPU + SPARC server cluster.
 * 🧪 **[Hardware Maintenance & Stress-Testing Sample (HU)](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — *The Great Corsair DDR3 Project*: 17–29 hour MemTest86+ Triple Channel stress tests on a Lenovo ThinkStation S20.
-* 📝 **[Blog & Planned Concepts Showcase](./Projekts/Blog-Showcase.md)** — Curated recommendations from [lordathis.blogspot.com](https://lordathis.blogspot.com/), including documented concepts and planned ideas.
+* 📝 **[Blog, Lectures & Planned Concepts Showcase](./Projekts/Blog-Showcase.md)** — Curated highlights from [lordathis.blogspot.com](https://lordathis.blogspot.com/), including tools (e.g., *Free QR Code Generator*) and past lectures (e.g., *Impact of Technology on Our Lives*, 2016).
 
 ### 🕹️ Retro Computing & Collector's Passion
 

@@ -62,12 +62,34 @@ Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív bl
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/LordAthis/RTS">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=RTS&theme=tokyonight&hide_border=true" width="100%" alt="RTS" />
+      </a>
+      <details>
+        <summary>⚙️ <strong>RTS Ökoszisztéma</strong> — Több repóból álló szerviz- és automatizálási rendszer</summary>
+        <p>18+ nyilvános modult összefogó karbantartási és diagnosztikai ökoszisztéma, hamarosan érkező zárt forrású, egységes grafikus központi alkalmazással (<code>.exe</code>).</p>
+        <p>👉 <a href="./Projekts/RTS.md">Projekt részletei</a></p>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LordAthis/IWS">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=IWS&theme=tokyonight&hide_border=true" width="100%" alt="IWS" />
+      </a>
+      <details>
+        <summary>🛡️ <strong>IWS</strong> — Increase Windows Security</summary>
+        <p>Önállóan is kiemelt Windows biztonsági hardening eszköztár grafikus telepítővel, amely egyben az RTS rendszer kulcsmodulja is.</p>
+        <p>👉 <a href="./Projekts/IWS.md">Projekt részletei</a></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/LordAthis/Network-Tools">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=Network-Tools&theme=tokyonight&hide_border=true" width="100%" alt="Network-Tools" />
       </a>
       <details>
         <summary>🌐 <strong>Network-Tools</strong> — Önálló hálózati diagnosztikai csomag</summary>
-        <p>PowerShell-alapú hálózatfelderítő, diagnosztikai és hibakereső eszköztár.</p>
+        <p>PowerShell / Linux / macOS hálózatfelderítő és hibakereső eszköztár, valamint Android alkalmazás (jelenleg a <code>feature/android-app</code> ágon, hamarosan a <code>main</code> ágon).</p>
         <p>👉 <a href="./Projekts/Network-Tools.md">Projekt részletei</a></p>
       </details>
     </td>
@@ -88,28 +110,40 @@ Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív bl
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=HardwareConflict-Resolver&theme=tokyonight&hide_border=true" width="100%" alt="HardwareConflict-Resolver" />
       </a>
       <details>
-        <summary>🔧 <strong>HardwareConflict-Resolver</strong> — Önálló hardverkonfliktus-feloldó</summary>
-        <p>Bár az RTS része is lehetne, önállóan is kiemelt jelentőségű projekt a hardver- és illesztőprogram-ütközések feltárására és megoldására.</p>
+        <summary>🔧 <strong>HardwareConflict-Resolver (HCR)</strong> — Önálló hardverkonfliktus-feloldó</summary>
+        <p>Bár az RTS része is lehetne, önállóan is kiemelt jelentőségű projekt a hardver-, driver- és szolgáltatás-ütközések feltárására és megoldására.</p>
         <p>👉 <a href="./Projekts/HardwareConflict-Resolver.md">Projekt részletei</a></p>
       </details>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/LordAthis/A_T_I">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=A_T_I&theme=tokyonight&hide_border=true" width="100%" alt="RTS / A_T_I" />
+      <a href="https://github.com/LordAthis/DeepSysTools">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=DeepSysTools&theme=tokyonight&hide_border=true" width="100%" alt="DeepSysTools" />
       </a>
       <details>
-        <summary>⚙️ <strong>RTS Ökoszisztéma</strong> — Több repóból álló szerviz- és automatizálási rendszer</summary>
-        <p>Több különálló repót összefogó karbantartási, tesztelési és telepítés-automatizálási projekt.</p>
-        <p>👉 <a href="./Projekts/RTS.md">Projekt részletei</a></p>
+        <summary>🛠️ <strong>DeepSysTools (DST)</strong> — Mély Windows beállítások és diagnosztika</summary>
+        <p>A Windows mélyebben elrejtett és régebbi rendszerszintű beállításainak elérését, diagnosztikáját és javítását könnyíti meg (az RTS része).</p>
+        <p>👉 <a href="./Projekts/RTS.md">Részletek az RTS oldalon</a></p>
       </details>
     </td>
   </tr>
 </table>
 
 <details>
-  <summary>🧩 <strong>Kisebb kiegészítők, böngésző-bővítmények és telepítési segédletek</strong> <em>(Kattints a lenyitáshoz)</em></summary>
+  <summary>🧩 <strong>Kisebb kiegészítők, böngésző-bővítmények és karbantartói segédletek</strong> <em>(Kattints a lenyitáshoz)</em></summary>
   <br/>
   <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/LordAthis/User_Reset_Win">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=User_Reset_Win&theme=tokyonight&hide_border=true" width="100%" alt="User_Reset_Win" />
+        </a>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/LordAthis/DiagMailer">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=DiagMailer&theme=tokyonight&hide_border=true" width="100%" alt="DiagMailer" />
+        </a>
+      </td>
+    </tr>
     <tr>
       <td width="50%" valign="top">
         <a href="https://github.com/LordAthis/MotwCleaner">
@@ -117,15 +151,15 @@ Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív bl
         </a>
       </td>
       <td width="50%" valign="top">
-        <a href="https://github.com/LordAthis/User_Reset_Win">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=User_Reset_Win&theme=tokyonight&hide_border=true" width="100%" alt="User_Reset_Win" />
+        <a href="https://github.com/LordAthis/torlink_GUI_-Hu">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=LordAthis&repo=torlink_GUI_-Hu&theme=tokyonight&hide_border=true" width="100%" alt="torlink_GUI_-Hu" />
         </a>
       </td>
     </tr>
   </table>
   <ul>
-    <li><strong>Kisebb kiegészítők és bővítmények:</strong> <code>MotwCleaner</code>, <code>CoffeTime</code>, <code>AI_Helper_Brave_Ext</code>, <code>f404p</code> stb. → <a href="./Projekts/Utilities-and-Extensions.md">Teljes áttekintés</a></li>
-    <li><strong>Szerver- és gép-telepítési segédletek:</strong> Automatizálási szkriptek új szerverek és új gépek telepítéséhez, karbantartási munkákhoz és hibakereséshez.</li>
+    <li><strong>Kisebb kiegészítők és bővítmények:</strong> <code>MotwCleaner</code> (Hu/En/De/Fr), <code>DiagMailer</code>, <code>win11_stop.bat</code>, <code>torlink_GUI_-Hu</code>, <code>CoffeTime</code>, <code>AI_Helper_Brave_Ext</code>, <code>all_bookmark_to_one</code> <em>(tervben)</em>, <code>f404p</code> → <a href="./Projekts/Utilities-and-Extensions.md">Teljes áttekintés</a></li>
+    <li><strong>Karbantartói és telepítési segédletek:</strong> <code>User_Reset_Win</code>, <code>SetUpER</code>, valamint automatizálási szkriptek új szerverek és új gépek telepítéséhez, karbantartáshoz és hibakereséshez.</li>
   </ul>
 </details>
 
@@ -143,7 +177,7 @@ Kattints a kártyákra a repók megnyitásához, vagy nyisd le az interaktív bl
 
 * 🤖 **[AI & Többcélú Homelab Cluster összefoglaló](./Projekts/AI-HomeLab.md)** — Részletes projektismertető és Logout.hu cikksorozat a saját multi-GPU és SPARC/x86_64 szerverklaszter építéséről.
 * 🧪 **[Karbantartási és tesztelési minta: A nagy Corsair DDR3 projekt](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — 17–29 órás MemTest86+ stressz-tesztek egy Lenovo ThinkStation S20 munkaállomáson.
-* 📝 **[Blog-ajánló és tervezett koncepciók](./Projekts/Blog-Showcase.md)** — Válogatás a [lordathis.blogspot.com](https://lordathis.blogspot.com/) írásaiból, beleértve a megtervezett, cikkel dokumentált ötleteket is.
+* 📝 **[Blog-ajánló, előadások és tervezett koncepciók](./Projekts/Blog-Showcase.md)** — Válogatás a [lordathis.blogspot.com](https://lordathis.blogspot.com/) írásaiból, pl. *Ingyenes QR kód generátor 2* és régi előadások (*I. Technika hatása az életünkre*, 2016).
 
 ### 🕹️ RETRO rajongás és gyűjtői szenvedély
 
