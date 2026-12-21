@@ -28,6 +28,9 @@
     <a href="https://www.youtube.com/@LordAthis">
       <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
     </a>
+    <a href="https://x.com/LordAthis">
+      <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+    </a>
     <a href="https://about.me/lordathis">
       <img src="https://img.shields.io/badge/About.me-00A98F?style=for-the-badge&logo=about.me&logoColor=white" alt="About.me" />
     </a>
@@ -55,7 +58,7 @@ With **25+ years of hands-on experience in IT** (since 2000), I bridge the gap b
 
 ---
 
-### 🗂️ Project Cards (`Projekts/`)
+### 🗂️ Interactive Project Cards (`Projekts/`)
 
 Click any card to explore the repository or open the interactive drawer for architectural details:
 
@@ -165,7 +168,7 @@ Click any card to explore the repository or open the interactive drawer for arch
 
 ---
 
-### 🖥️ Homelab, Technical Articles & Blog Showcase
+### 🖥️ Homelab, Education, Articles & Knowledge Base
 
 <div align="center">
   <img src="https://github.com/LordAthis/LordAthis/blob/main/assets/homelab.jpeg" width="30%" alt="LordAthis Homelab & Server Rack" />
@@ -175,11 +178,11 @@ Click any card to explore the repository or open the interactive drawer for arch
 
 <br/>
 
-* 🤖 **[AI & Multi-Purpose Homelab Cluster](./Projekts/AI-HomeLab.md)** — Full summary and Logout.hu article series on my self-hosted x86_64 + multi-GPU + SPARC server cluster.
-* 🧪 **[Hardware Maintenance & Stress-Testing Sample (HU)](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — *The Great Corsair DDR3 Project*: 17–29 hour MemTest86+ Triple Channel stress tests on a Lenovo ThinkStation S20.
-* 📝 **[Blog, Lectures & Planned Concepts Showcase](./Projekts/Blog-Showcase.md)** — Curated highlights from [lordathis.blogspot.com](https://lordathis.blogspot.com/), including tools (e.g., *Free QR Code Generator*) and past lectures (e.g., *Impact of Technology on Our Lives*, 2016).
 * 🎓 **[Lectures & Education](./Lectures-and-Education/README.md)** — Interactive courses and presentations, starting with the **[ITIL Interactive Crash Course (2026)](https://lordathis.github.io/web-hub/itil/index.html)**.
-* 🌌 **[Interests & Knowledge Base](./Interests-and-Research/README.md)** — Curated materials on Physics, Mathematics, Futures Studies, Retro Computing, and Blockchain Technology.
+* 🌌 **[Interests & Knowledge Base](./Interests-and-Research/README.md)** — Curated materials on Physics, Mathematics, Futures Studies, Retro Computing, Blockchain Technology, and off-duty interests.
+* 🤖 **[AI & Multi-Purpose Homelab Cluster](./Projekts/AI-HomeLab.md)** — Full summary and Logout.hu article series on my self-hosted x86_64 + multi-GPU + SPARC server cluster.
+* 🧪 **[Hardware Maintenance & Stress-Testing Sample (HU)](https://logout.hu/bejegyzes/a_nagy_triple_channel_tesz_hogyan_lett_egy_hibas_2.html)** — *The Great Corsair DDR3 Project*: 17–29 hour MemTest86+ Triple Channel stress tests on a Lenovo ThinkStation S20 *(backed by strong community feedback on HardverApró)*.
+* 📝 **[Blog, Lectures & Video Showcase](./Projekts/Blog-Showcase.md)** — Curated highlights from [lordathis.blogspot.com](https://lordathis.blogspot.com/), Logout.hu, and YouTube.
 
 ### 🕹️ Retro Computing & Collector's Passion
 
@@ -210,4 +213,5 @@ Click any card to explore the repository or open the interactive drawer for arch
 * 📝 **Blog:** [lordathis.blogspot.com](https://lordathis.blogspot.com/)
 * 🧮 **Crypto Project:** [cryptocalc.eu](https://cryptocalc.eu)
 * 🎥 **YouTube:** [youtube.com/@LordAthis](https://www.youtube.com/@LordAthis)
+* 𝕏 **X / Twitter:** [x.com/LordAthis](https://x.com/LordAthis)
 * 🌐 **About.me:** [about.me/lordathis](https://about.me/lordathis)
