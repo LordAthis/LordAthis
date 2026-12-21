@@ -131,6 +131,8 @@ Click any card to explore the repository or open the interactive drawer for arch
   </ul>
 </details>
 
+### 🖥️ Homelab, Technical Articles & Blog Showcase
+
 ---<div align="center">
   <img src="https://github.com/LordAthis/LordAthis/blob/main/assets/homelab.jpeg" width="30%" alt="LordAthis Homelab & Server Rack" />
   <br/>
